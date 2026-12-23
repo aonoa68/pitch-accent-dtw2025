@@ -1,0 +1,104 @@
+[
+ {
+  "method": "f0dtw_rec",
+  "raw_nearest": {
+   "tokyo": 41,
+   "kansai": 26,
+   "tarui": 1
+  },
+  "z_nearest": {
+   "tokyo": 35,
+   "tarui": 20,
+   "kansai": 12,
+   "kagoshima": 1
+  },
+  "z_dTK_median": -0.124,
+  "z_dTK_IQR": [
+   -0.207,
+   0.013
+  ],
+  "raw_dTK_median": -0.0067
+ },
+ {
+  "method": "w2v_L9_dtw",
+  "raw_nearest": {
+   "kansai": 32,
+   "tarui": 27,
+   "kagoshima": 6,
+   "tokyo": 3
+  },
+  "z_nearest": {
+   "tarui": 29,
+   "kansai": 26,
+   "tokyo": 9,
+   "kagoshima": 4
+  },
+  "z_dTK_median": 0.053,
+  "z_dTK_IQR": [
+   0.005,
+   0.076
+  ],
+  "raw_dTK_median": 0.1372
+ },
+ {
+  "method": "w2v_L24_dtw",
+  "raw_nearest": {
+   "kagoshima": 65,
+   "kansai": 1,
+   "tokyo": 1,
+   "tarui": 1
+  },
+  "z_nearest": {
+   "kansai": 24,
+   "kagoshima": 20,
+   "tokyo": 16,
+   "tarui": 8
+  },
+  "z_dTK_median": 0.012,
+  "z_dTK_IQR": [
+   -0.079,
+   0.282
+  ],
+  "raw_dTK_median": -43.2705
+ },
+ {
+  "method": "w2v_L24_mean",
+  "raw_nearest": {
+   "tokyo": 56,
+   "kagoshima": 7,
+   "kansai": 4,
+   "tarui": 1
+  },
+  "z_nearest": {
+   "kansai": 21,
+   "tarui": 17,
+   "tokyo": 16,
+   "kagoshima": 14
+  },
+  "z_dTK_median": 0.031,
+  "z_dTK_IQR": [
+   -0.133,
+   0.164
+  ],
+  "raw_dTK_median": -0.0
+ },
+ {
+  "method": "w2v_L9_mean",
+  "raw_nearest": {
+   "tokyo": 49,
+   "tarui": 10,
+   "kansai": 9
+  },
+  "z_nearest": {
+   "tokyo": 48,
+   "kansai": 18,
+   "kagoshima": 2
+  },
+  "z_dTK_median": -0.115,
+  "z_dTK_IQR": [
+   -0.211,
+   0.027
+  ],
+  "raw_dTK_median": -0.0169
+ }
+]

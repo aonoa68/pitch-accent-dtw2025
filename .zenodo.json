@@ -1,6 +1,6 @@
 {
-  "title": "Speaker-normalized Acoustic Distance for Japanese Pitch Accent: Design Principles and Evaluation",
-  "description": "Code and materials for a speaker-normalized acoustic distance that positions Japanese speakers along documented pitch-accent gradients. Axis poles are anchored in independent phonological descriptions of four canonical accent varieties (Tokyo, Kansai, Tarui, Kagoshima). Includes the F0 normalization pipeline (semitone + MAD z-scoring), the Sakoe-Chiba constrained DTW distance, baseline metrics (mean F0, histogram EMD, wav2vec 2.0), and the gradient-preservation evaluation on 68 speakers from Kashiwabara (intermediate Tarui zone).",
+  "title": "Placing speakers on the Tokyo–Kansai pitch-accent gradient: a phrase-level, speaker-normalized acoustic measure evaluated on a transitional dialect community and on Tokyo-type and Kansai-type speakers (code and derived data, v2)",
+  "description": "Code, derived data and results for a phrase-level, speaker-normalized acoustic measure that positions a recording of a read passage on the Tokyo–Kansai pitch-accent gradient. F0 is extracted for short phrases, normalized within speaker, and compared by dynamic time warping with reference contours synthesized from published high/low descriptions of four accent varieties (Tokyo, Kansai, Tarui, Kagoshima), with a reference-wise score normalization. The release (folder v2/) contains the analysis scripts, forced alignments and F0 contours for 68 Kashiwabara speakers, the author's four renditions and 14 newly recorded Tokyo-type and Kansai-type speakers, the per-speaker scores, the end-point test, the recorded-reference baselines and the sensitivity analyses. No raw audio, questionnaire responses or participant names are included. The repository root holds the earlier (v1) whole-utterance version for reference.",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
@@ -14,10 +14,10 @@
   "keywords": [
     "Japanese pitch accent",
     "prosody",
+    "dialect variation",
     "speaker normalization",
     "dynamic time warping",
-    "acoustic distance",
-    "dialectology",
-    "speech analysis"
+    "fundamental frequency",
+    "measurement validity"
   ]
 }

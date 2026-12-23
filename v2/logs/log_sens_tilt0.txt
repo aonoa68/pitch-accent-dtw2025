@@ -1,0 +1,14 @@
+./tacl2025/jasa_submission/revision/pipeline_v2/norm_scores_sens.py:48: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  m = df.set_index("file").join(base[["z_nearest", "z_dT_minus_dK"]], rsuffix="_base")
+=== TAG=tilt0 alpha=0.7 center=mean ref_scale=track ===
+         file  z_tokyo  z_kansai  z_tarui  z_kagoshima z_nearest
+kagoshima.WAV   -0.481    -0.599   -0.455       -0.928 kagoshima
+   kansai.WAV   -0.649    -0.978   -0.895       -0.666    kansai
+    tarui.WAV   -0.358    -0.359   -0.498        0.057     tarui
+    tokyo.WAV   -0.659    -0.276   -0.471       -0.449     tokyo
+Kashiwabara z_nearest: {'tarui': 30, 'tokyo': 22, 'kagoshima': 8, 'kansai': 8}
+z_dT-dK median +0.014
+agreement with primary (Kashiwabara): 68/68 = 100.0%
+changed speakers: 0
+spearman axis vs primary: 0.998
+DONE

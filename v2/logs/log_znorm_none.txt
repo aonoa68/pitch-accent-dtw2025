@@ -1,0 +1,37 @@
+=== ref_scale=none: informants (score-normalized) ===
+         file  z_tokyo  z_kansai  z_tarui  z_kagoshima z_nearest raw_nearest  zvote_tokyo  zvote_kansai  zvote_tarui  zvote_kagoshima
+kagoshima.WAV   -0.549    -0.598   -0.381       -0.933 kagoshima   kagoshima        0.304         0.130        0.087            0.478
+   kansai.WAV   -0.539    -1.010   -0.913       -0.574    kansai       tarui        0.261         0.261        0.348            0.130
+    tarui.WAV   -0.539    -0.396   -0.527       -0.032     tokyo       tarui        0.391         0.130        0.304            0.174
+    tokyo.WAV   -0.891    -0.318   -0.534       -0.537     tokyo       tokyo        0.435         0.087        0.304            0.174
+Kashiwabara z_nearest: {'tarui': 32, 'tokyo': 21, 'kagoshima': 8, 'kansai': 7} | raw_nearest: {'tarui': 53, 'tokyo': 11, 'kansai': 3, 'kagoshima': 1}
+z scores mean: {'tokyo': np.float64(-0.478), 'kansai': np.float64(-0.494), 'tarui': np.float64(-0.535), 'kagoshima': np.float64(-0.372)}
+z_dT-dK median +0.014 IQR [-0.068,+0.140]; z_dTa-dK median -0.047; z_dTa-dT median -0.069
+mean zvote: {'tokyo': np.float64(0.32), 'kansai': np.float64(0.27), 'tarui': np.float64(0.249), 'kagoshima': np.float64(0.162)}
+per-item z-winner share (Kashiwabara):
+       item  tokyo  kansai  tarui  kagoshima    pT    pK   pTa
+ konnichiwa   0.03    0.21   0.44       0.32 LHHHH LHLLL HLLLL
+    konomae   0.18    0.38   0.25       0.19  LHHL  HHHL  HHHL
+   ryokouni   0.66    0.21   0.09       0.04  LHHH  LLLH  HHHH
+     sokowa   0.25    0.07   0.56       0.12   LHH   LLH   HHH
+     kawaga   0.28    0.51   0.19       0.01   LHL   HLL   HLL
+       atte   0.16    0.22   0.25       0.37    HL    LH    HH
+  yoitokoro   0.60    0.06   0.34       0.00 HLLHH LHHHH HHHHH
+   denshani   0.35    0.04   0.25       0.35  LHHH  LLLH  HHHH
+     noreba   0.56    0.40   0.04       0.00   LHL   HHH   HHH
+  ichijikan   0.24    0.01   0.03       0.72 LHHLL HHHLL HHHLL
+       hodo   0.06    0.82   0.12       0.00    LH    HH    HH
+    deshita   0.39    0.38   0.23       0.00   HLL   HHH   HHH
+     yoruwa   0.10    0.40   0.50       0.00   HLL   LHL   HLL
+suzushikute   0.16    0.32   0.24       0.28 LHHLL HHLLL HHLLL
+        asa   0.33    0.15   0.41       0.11    HL    LR    HL
+   yamakara   0.68    0.19   0.03       0.10  LHLL  HLLL  HLLL
+     torino   0.51    0.18   0.31       0.00   LHH   HHH   HHH
+  nakigoega   0.07    0.18   0.57       0.18 LHLLL LLHLL HHHLL
+    anatamo   0.57    0.31   0.07       0.04  LHLL  HLLL  HLLL
+     itsuka   0.36    0.12   0.32       0.20   HLL   LLH   HHH
+    ikarete   0.60    0.18   0.22       0.00  LHHH  HHHH  HHHH
+       mite   0.17    0.36   0.24       0.23    HL    HH    HH
+    kudasai   0.00    0.48   0.06       0.45  LHHL  HHLL  HHLL
+bootstrap 95% CI: {'tarui': (np.float64(0.353), np.float64(0.588)), 'tokyo': (np.float64(0.206), np.float64(0.426)), 'kansai': (np.float64(0.044), np.float64(0.176)), 'dTK': (np.float64(-0.028), np.float64(0.059))}
+DONE

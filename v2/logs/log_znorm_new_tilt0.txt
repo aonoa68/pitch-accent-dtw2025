@@ -1,0 +1,20 @@
+computing baseline tensors for the pool (cached F0) ...
+pool check: max |z - paper z| = 0.00e+00  (OK)
+  f0dtw_sym      Kashiwabara z_nearest {'tarui': 30, 'tokyo': 22, 'kagoshima': 8, 'kansai': 8}  median z_dT-dK +0.014
+  meanlevel_sym  Kashiwabara z_nearest {'tokyo': 40, 'tarui': 15, 'kagoshima': 12, 'kansai': 1}  median z_dT-dK -0.108
+  emd_sym        Kashiwabara z_nearest {'tarui': 24, 'kagoshima': 23, 'tokyo': 11, 'kansai': 10}  median z_dT-dK +0.000
+KS01.wav: items 22  z T/K/Ta/Kg = -0.491/-0.911/-0.815/-0.531  nearest kansai  z_dT-dK +0.420
+KS02.wav: items 23  z T/K/Ta/Kg = -0.767/-1.053/-0.978/-0.723  nearest kansai  z_dT-dK +0.286
+KS03.wav: items 23  z T/K/Ta/Kg = -0.401/-0.818/-0.779/-0.407  nearest kansai  z_dT-dK +0.417
+KS04.wav: items 23  z T/K/Ta/Kg = +0.378/+0.314/+0.351/+0.209  nearest kagoshima  z_dT-dK +0.064
+KS05.wav: items 23  z T/K/Ta/Kg = -0.502/-0.948/-0.756/-0.346  nearest kansai  z_dT-dK +0.446
+KS06.wav: items 23  z T/K/Ta/Kg = -0.396/-0.828/-0.659/-0.318  nearest kansai  z_dT-dK +0.432
+KS07.wav: items 21  z T/K/Ta/Kg = -0.146/-0.397/-0.244/+0.039  nearest kansai  z_dT-dK +0.251
+TK01.wav: items 22  z T/K/Ta/Kg = -0.621/-0.448/-0.479/-0.552  nearest tokyo  z_dT-dK -0.173
+TK02.wav: items 23  z T/K/Ta/Kg = -0.394/-0.096/-0.345/-0.099  nearest tokyo  z_dT-dK -0.298
+TK03.wav: items 23  z T/K/Ta/Kg = -0.744/-0.386/-0.532/-0.262  nearest tokyo  z_dT-dK -0.358
+TK05.wav: items 22  z T/K/Ta/Kg = -0.369/-0.207/-0.228/-0.118  nearest tokyo  z_dT-dK -0.162
+TK06.wav: items 20  z T/K/Ta/Kg = -0.275/+0.062/+0.024/+0.064  nearest tokyo  z_dT-dK -0.338
+TK07.wav: items 22  z T/K/Ta/Kg = -0.754/-0.603/-0.731/-0.468  nearest tokyo  z_dT-dK -0.151
+TK08.wav: items 21  z T/K/Ta/Kg = -0.031/+0.346/+0.224/+0.212  nearest tokyo  z_dT-dK -0.377
+DONE 14 files -> results_endpoint_tilt0/speaker_scores.csv, results_endpoint_tilt0/kashiwabara_scores.csv

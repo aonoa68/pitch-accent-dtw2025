@@ -1,0 +1,140 @@
+form responses: 13  auto-include 12  auto-exclude 1
+[info] recorded-reference baselines included
+joined 13; used 13; excluded by screening 0
+# End-point test report
+
+form: `../../../../新規収録2026/form_responses_20261130.csv`  scores: `results_endpoint` (znorm_new.py)  n_boot=10000  seed=0  include_flagged=False
+
+Form responses 13; joined with audio 13; excluded by screening 0; used 13.
+
+## f0dtw_sym  (axis = z_dT_minus_dK, reference-wise Z-norm)
+
+| group | n | median z_dT−dK | 95% CI | IQR | nearest own (%) | 95% CI | nearest counts |
+|---|---|---|---|---|---|---|---|
+| tokyo | 6 | -0.3154 | [-0.3860, -0.1569] | [-0.3584, -0.2004] | 6/6 = 100% | [100, 100] | {'tokyo': 6} |
+| kashiwabara | 68 | +0.0171 | [-0.0299, +0.0789] | [-0.1483, +0.1376] | 30/68 = 44% | [32, 56] | {'tarui': 30, 'tokyo': 22, 'kagoshima': 8, 'kansai': 8} |
+| kansai | 7 | +0.4181 | [+0.2651, +0.4424] | [+0.2818, +0.4399] | 6/7 = 86% | [57, 100] | {'kansai': 6, 'kagoshima': 1} |
+
+- Stage 1  Tokyo vs Kansai: Mann–Whitney U = 0.0, p = 0.001166, Cliff's δ = -1.000  (PASS: need Tokyo median < Kansai median, p < .05)
+- Stage 3  Tokyo vs Kashiwabara: U = 40.0, p = 0.0003504, δ = -0.804
+- Stage 3  Kashiwabara vs Kansai: U = 37.0, p = 3.465e-05, δ = -0.845
+- Stage 3  Jonckheere–Terpstra (Tokyo < Kashiwabara < Kansai): JT = 849.0, permutation p = 9.999e-05; medians ordered: yes
+
+## meanlevel_sym  (axis = z_dT_minus_dK, reference-wise Z-norm)
+
+| group | n | median z_dT−dK | 95% CI | IQR | nearest own (%) | 95% CI | nearest counts |
+|---|---|---|---|---|---|---|---|
+| tokyo | 6 | -0.0209 | [-0.1415, +0.0722] | [-0.1037, +0.0262] | 3/6 = 50% | [17, 83] | {'tokyo': 3, 'kagoshima': 2, 'tarui': 1} |
+| kashiwabara | 68 | -0.1064 | [-0.1277, -0.0753] | [-0.1621, -0.0526] | 15/68 = 22% | [13, 32] | {'tokyo': 39, 'tarui': 15, 'kagoshima': 12, 'kansai': 2} |
+| kansai | 7 | +0.0158 | [-0.0785, +0.0322] | [-0.0718, +0.0256] | 2/7 = 29% | [0, 57] | {'kagoshima': 2, 'kansai': 2, 'tokyo': 2, 'tarui': 1} |
+
+- Stage 1  Tokyo vs Kansai: Mann–Whitney U = 19.0, p = 0.8357, Cliff's δ = -0.095  (FAIL: need Tokyo median < Kansai median, p < .05)
+- Stage 3  Tokyo vs Kashiwabara: U = 296.0, p = 0.0693, δ = +0.451
+- Stage 3  Kashiwabara vs Kansai: U = 100.0, p = 0.00998, δ = -0.580
+- Stage 3  Jonckheere–Terpstra (Tokyo < Kashiwabara < Kansai): JT = 511.0, permutation p = 0.2709; medians ordered: no
+
+## emd_sym  (axis = z_dT_minus_dK, reference-wise Z-norm)
+
+| group | n | median z_dT−dK | 95% CI | IQR | nearest own (%) | 95% CI | nearest counts |
+|---|---|---|---|---|---|---|---|
+| tokyo | 6 | -0.0447 | [-0.0594, -0.0265] | [-0.0542, -0.0354] | 3/6 = 50% | [17, 83] | {'tokyo': 3, 'tarui': 2, 'kagoshima': 1} |
+| kashiwabara | 68 | -0.0001 | [-0.0206, +0.0146] | [-0.0384, +0.0323] | 24/68 = 35% | [24, 47] | {'tarui': 24, 'kagoshima': 23, 'tokyo': 11, 'kansai': 10} |
+| kansai | 7 | +0.0731 | [+0.0307, +0.0958] | [+0.0384, +0.0897] | 2/7 = 29% | [0, 57] | {'tarui': 4, 'kansai': 2, 'kagoshima': 1} |
+
+- Stage 1  Tokyo vs Kansai: Mann–Whitney U = 0.0, p = 0.001166, Cliff's δ = -1.000  (PASS: need Tokyo median < Kansai median, p < .05)
+- Stage 3  Tokyo vs Kashiwabara: U = 103.0, p = 0.0446, δ = -0.495
+- Stage 3  Kashiwabara vs Kansai: U = 74.0, p = 0.001634, δ = -0.689
+- Stage 3  Jonckheere–Terpstra (Tokyo < Kashiwabara < Kansai): JT = 749.0, permutation p = 0.0005; medians ordered: yes
+
+## f0dtw_rec  (axis = z_dT_minus_dK, reference-wise Z-norm)
+
+| group | n | median z_dT−dK | 95% CI | IQR | nearest own (%) | 95% CI | nearest counts |
+|---|---|---|---|---|---|---|---|
+| tokyo | 6 | -0.4748 | [-0.6892, -0.2206] | [-0.5371, -0.3795] | 6/6 = 100% | [100, 100] | {'tokyo': 6} |
+| kashiwabara | 68 | -0.1242 | [-0.1636, -0.0734] | [-0.2067, +0.0129] | 20/68 = 29% | [19, 40] | {'tokyo': 35, 'tarui': 20, 'kansai': 12, 'kagoshima': 1} |
+| kansai | 7 | +0.4277 | [+0.3100, +0.4838] | [+0.3337, +0.4758] | 6/7 = 86% | [57, 100] | {'kansai': 6, 'tarui': 1} |
+
+- Stage 1  Tokyo vs Kansai: Mann–Whitney U = 1.0, p = 0.002331, Cliff's δ = -0.952  (PASS: need Tokyo median < Kansai median, p < .05)
+- Stage 3  Tokyo vs Kashiwabara: U = 56.0, p = 0.001836, δ = -0.725
+- Stage 3  Kashiwabara vs Kansai: U = 45.0, p = 9.756e-05, δ = -0.811
+- Stage 3  Jonckheere–Terpstra (Tokyo < Kashiwabara < Kansai): JT = 824.0, permutation p = 9.999e-05; medians ordered: yes
+
+## meanlevel_rec  (axis = z_dT_minus_dK, reference-wise Z-norm)
+
+| group | n | median z_dT−dK | 95% CI | IQR | nearest own (%) | 95% CI | nearest counts |
+|---|---|---|---|---|---|---|---|
+| tokyo | 6 | -0.1284 | [-0.2853, -0.0320] | [-0.2365, -0.0850] | 0/6 = 0% | [0, 0] | {'tarui': 6} |
+| kashiwabara | 68 | -0.0350 | [-0.0665, -0.0141] | [-0.0892, +0.0175] | 52/68 = 76% | [66, 87] | {'tarui': 52, 'tokyo': 8, 'kagoshima': 6, 'kansai': 2} |
+| kansai | 7 | -0.0718 | [-0.1555, +0.0392] | [-0.1224, -0.0098] | 1/7 = 14% | [0, 43] | {'tarui': 5, 'kansai': 1, 'tokyo': 1} |
+
+- Stage 1  Tokyo vs Kansai: Mann–Whitney U = 12.0, p = 0.2343, Cliff's δ = -0.429  (FAIL: need Tokyo median < Kansai median, p < .05)
+- Stage 3  Tokyo vs Kashiwabara: U = 92.0, p = 0.02448, δ = -0.549
+- Stage 3  Kashiwabara vs Kansai: U = 278.0, p = 0.4801, δ = +0.168
+- Stage 3  Jonckheere–Terpstra (Tokyo < Kashiwabara < Kansai): JT = 544.0, permutation p = 0.1506; medians ordered: no
+
+## emd_rec  (axis = z_dT_minus_dK, reference-wise Z-norm)
+
+| group | n | median z_dT−dK | 95% CI | IQR | nearest own (%) | 95% CI | nearest counts |
+|---|---|---|---|---|---|---|---|
+| tokyo | 6 | -0.1881 | [-0.2608, -0.0598] | [-0.2431, -0.1560] | 3/6 = 50% | [17, 83] | {'tarui': 3, 'tokyo': 3} |
+| kashiwabara | 68 | -0.0166 | [-0.0496, +0.0123] | [-0.0690, +0.0519] | 30/68 = 44% | [32, 56] | {'tarui': 30, 'tokyo': 24, 'kansai': 8, 'kagoshima': 6} |
+| kansai | 7 | +0.1970 | [+0.1420, +0.2218] | [+0.1645, +0.2132] | 5/7 = 71% | [43, 100] | {'kansai': 5, 'tarui': 2} |
+
+- Stage 1  Tokyo vs Kansai: Mann–Whitney U = 1.0, p = 0.002331, Cliff's δ = -0.952  (PASS: need Tokyo median < Kansai median, p < .05)
+- Stage 3  Tokyo vs Kashiwabara: U = 58.0, p = 0.002194, δ = -0.716
+- Stage 3  Kashiwabara vs Kansai: U = 56.0, p = 0.0003265, δ = -0.765
+- Stage 3  Jonckheere–Terpstra (Tokyo < Kashiwabara < Kansai): JT = 811.0, permutation p = 9.999e-05; medians ordered: yes
+
+## w2v_L24_mean  (axis = z_dT_minus_dK, reference-wise Z-norm)
+
+| group | n | median z_dT−dK | 95% CI | IQR | nearest own (%) | 95% CI | nearest counts |
+|---|---|---|---|---|---|---|---|
+| tokyo | 6 | -0.0883 | [-0.2287, +0.1961] | [-0.1678, +0.1264] | 1/6 = 17% | [0, 50] | {'tarui': 2, 'kagoshima': 2, 'kansai': 1, 'tokyo': 1} |
+| kashiwabara | 68 | +0.0315 | [-0.0268, +0.0758] | [-0.1327, +0.1641] | 17/68 = 25% | [15, 35] | {'kansai': 21, 'tarui': 17, 'tokyo': 16, 'kagoshima': 14} |
+| kansai | 7 | -0.2411 | [-0.2726, +0.0856] | [-0.2723, +0.0399] | 1/7 = 14% | [0, 43] | {'kagoshima': 4, 'tarui': 1, 'kansai': 1, 'tokyo': 1} |
+
+- Stage 1  Tokyo vs Kansai: Mann–Whitney U = 25.0, p = 0.6282, Cliff's δ = +0.190  (FAIL: need Tokyo median < Kansai median, p < .05)
+- Stage 3  Tokyo vs Kashiwabara: U = 172.0, p = 0.542, δ = -0.157
+- Stage 3  Kashiwabara vs Kansai: U = 321.0, p = 0.1352, δ = +0.349
+- Stage 3  Jonckheere–Terpstra (Tokyo < Kashiwabara < Kansai): JT = 408.0, permutation p = 0.766; medians ordered: no
+
+## w2v_L24_dtw  (axis = z_dT_minus_dK, reference-wise Z-norm)
+
+| group | n | median z_dT−dK | 95% CI | IQR | nearest own (%) | 95% CI | nearest counts |
+|---|---|---|---|---|---|---|---|
+| tokyo | 6 | +0.1630 | [-0.0613, +0.5634] | [-0.0057, +0.3423] | 2/6 = 33% | [0, 67] | {'tarui': 2, 'kansai': 2, 'tokyo': 2} |
+| kashiwabara | 68 | +0.0116 | [-0.0420, +0.1198] | [-0.0786, +0.2823] | 8/68 = 12% | [4, 21] | {'kansai': 24, 'kagoshima': 20, 'tokyo': 16, 'tarui': 8} |
+| kansai | 7 | +0.1634 | [-0.1502, +0.2971] | [-0.1052, +0.2802] | 4/7 = 57% | [14, 86] | {'kansai': 4, 'tokyo': 3} |
+
+- Stage 1  Tokyo vs Kansai: Mann–Whitney U = 26.0, p = 0.5338, Cliff's δ = +0.238  (FAIL: need Tokyo median < Kansai median, p < .05)
+- Stage 3  Tokyo vs Kashiwabara: U = 248.0, p = 0.3984, δ = +0.216
+- Stage 3  Kashiwabara vs Kansai: U = 245.0, p = 0.9078, δ = +0.029
+- Stage 3  Jonckheere–Terpstra (Tokyo < Kashiwabara < Kansai): JT = 407.0, permutation p = 0.76; medians ordered: no
+
+## w2v_L9_dtw  (axis = z_dT_minus_dK, reference-wise Z-norm)
+
+| group | n | median z_dT−dK | 95% CI | IQR | nearest own (%) | 95% CI | nearest counts |
+|---|---|---|---|---|---|---|---|
+| tokyo | 6 | +0.0012 | [-0.0274, +0.0327] | [-0.0020, +0.0223] | 2/6 = 33% | [0, 67] | {'tarui': 3, 'tokyo': 2, 'kansai': 1} |
+| kashiwabara | 68 | +0.0525 | [+0.0326, +0.0622] | [+0.0049, +0.0760] | 29/68 = 43% | [31, 54] | {'tarui': 29, 'kansai': 26, 'tokyo': 9, 'kagoshima': 4} |
+| kansai | 7 | +0.0527 | [+0.0386, +0.0667] | [+0.0429, +0.0648] | 2/7 = 29% | [0, 57] | {'tarui': 3, 'kansai': 2, 'tokyo': 1, 'kagoshima': 1} |
+
+- Stage 1  Tokyo vs Kansai: Mann–Whitney U = 3.0, p = 0.008159, Cliff's δ = -0.857  (PASS: need Tokyo median < Kansai median, p < .05)
+- Stage 3  Tokyo vs Kashiwabara: U = 100.0, p = 0.03814, δ = -0.510
+- Stage 3  Kashiwabara vs Kansai: U = 215.0, p = 0.6882, δ = -0.097
+- Stage 3  Jonckheere–Terpstra (Tokyo < Kashiwabara < Kansai): JT = 608.0, permutation p = 0.0332; medians ordered: yes
+
+## w2v_L9_mean  (axis = z_dT_minus_dK, reference-wise Z-norm)
+
+| group | n | median z_dT−dK | 95% CI | IQR | nearest own (%) | 95% CI | nearest counts |
+|---|---|---|---|---|---|---|---|
+| tokyo | 6 | -0.0158 | [-0.2740, +0.0510] | [-0.1391, +0.0348] | 3/6 = 50% | [17, 83] | {'kansai': 3, 'tokyo': 3} |
+| kashiwabara | 68 | -0.1150 | [-0.1540, -0.0421] | [-0.2114, +0.0265] | 0/68 = 0% | [0, 0] | {'tokyo': 48, 'kansai': 18, 'kagoshima': 2} |
+| kansai | 7 | +0.2349 | [+0.1923, +0.3101] | [+0.2102, +0.2878] | 6/7 = 86% | [57, 100] | {'kansai': 6, 'tokyo': 1} |
+
+- Stage 1  Tokyo vs Kansai: Mann–Whitney U = 5.0, p = 0.02214, Cliff's δ = -0.762  (PASS: need Tokyo median < Kansai median, p < .05)
+- Stage 3  Tokyo vs Kashiwabara: U = 222.0, p = 0.7353, δ = +0.088
+- Stage 3  Kashiwabara vs Kansai: U = 74.0, p = 0.001634, δ = -0.689
+- Stage 3  Jonckheere–Terpstra (Tokyo < Kashiwabara < Kansai): JT = 625.0, permutation p = 0.0174; medians ordered: no
+
+written: results_endpoint/endpoint_screening.csv results_endpoint/endpoint_speakers.csv results_endpoint/endpoint_summary.csv results_endpoint/endpoint_tests.csv results_endpoint/endpoint_report.md

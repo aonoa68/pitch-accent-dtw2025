@@ -1,0 +1,24 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 422/422 [00:00<00:00, 16415.30it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: facebook/wav2vec2-large-xlsr-53
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+project_hid.bias             | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+quantizer.codevectors        | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+project_hid.weight           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+embeddings ready
+{'method': 'f0dtw_rec', 'raw_nearest': {'tokyo': 41, 'kansai': 26, 'tarui': 1}, 'z_nearest': {'tokyo': 35, 'tarui': 20, 'kansai': 12, 'kagoshima': 1}, 'z_dTK_median': np.float64(-0.124), 'z_dTK_IQR': (np.float64(-0.207), np.float64(0.013)), 'raw_dTK_median': np.float64(-0.0067)}
+{'method': 'w2v_L9_dtw', 'raw_nearest': {'kansai': 32, 'tarui': 27, 'kagoshima': 6, 'tokyo': 3}, 'z_nearest': {'tarui': 29, 'kansai': 26, 'tokyo': 9, 'kagoshima': 4}, 'z_dTK_median': np.float64(0.053), 'z_dTK_IQR': (np.float64(0.005), np.float64(0.076)), 'raw_dTK_median': np.float64(0.1372)}
+{'method': 'w2v_L24_dtw', 'raw_nearest': {'kagoshima': 65, 'kansai': 1, 'tokyo': 1, 'tarui': 1}, 'z_nearest': {'kansai': 24, 'kagoshima': 20, 'tokyo': 16, 'tarui': 8}, 'z_dTK_median': np.float64(0.012), 'z_dTK_IQR': (np.float64(-0.079), np.float64(0.282)), 'raw_dTK_median': np.float64(-43.2705)}
+{'method': 'w2v_L24_mean', 'raw_nearest': {'tokyo': 56, 'kagoshima': 7, 'kansai': 4, 'tarui': 1}, 'z_nearest': {'kansai': 21, 'tarui': 17, 'tokyo': 16, 'kagoshima': 14}, 'z_dTK_median': np.float64(0.031), 'z_dTK_IQR': (np.float64(-0.133), np.float64(0.164)), 'raw_dTK_median': np.float64(-0.0)}
+{'method': 'w2v_L9_mean', 'raw_nearest': {'tokyo': 49, 'tarui': 10, 'kansai': 9}, 'z_nearest': {'tokyo': 48, 'kansai': 18, 'kagoshima': 2}, 'z_dTK_median': np.float64(-0.115), 'z_dTK_IQR': (np.float64(-0.211), np.float64(0.027)), 'raw_dTK_median': np.float64(-0.0169)}
+DONE

@@ -1,0 +1,40 @@
+W1202 13:40:00.818000 84859 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pool check f0dtw_rec     max |z - paper z| = 0.00e+00 (OK)  z_nearest {'tokyo': 35, 'tarui': 20, 'kansai': 12, 'kagoshima': 1}  median z_dT-dK -0.124
+pool check w2v_L9_dtw    max |z - paper z| = 0.00e+00 (OK)  z_nearest {'tarui': 29, 'kansai': 26, 'tokyo': 9, 'kagoshima': 4}  median z_dT-dK +0.053
+pool check w2v_L24_dtw   max |z - paper z| = 0.00e+00 (OK)  z_nearest {'kansai': 24, 'kagoshima': 20, 'tokyo': 16, 'tarui': 8}  median z_dT-dK +0.012
+pool check w2v_L24_mean  max |z - paper z| = 0.00e+00 (OK)  z_nearest {'kansai': 21, 'tarui': 17, 'tokyo': 16, 'kagoshima': 14}  median z_dT-dK +0.031
+pool check w2v_L9_mean   max |z - paper z| = 0.00e+00 (OK)  z_nearest {'tokyo': 48, 'kansai': 18, 'kagoshima': 2}  median z_dT-dK -0.115
+pool check meanlevel_rec (no paper csv; new baseline)  z_nearest {'tarui': 52, 'tokyo': 8, 'kagoshima': 6, 'kansai': 2}  median z_dT-dK -0.035
+pool check emd_rec       (no paper csv; new baseline)  z_nearest {'tarui': 30, 'tokyo': 24, 'kansai': 8, 'kagoshima': 6}  median z_dT-dK -0.017
+KS01.wav: items 22  f0dtw_rec z T/K/Ta/Kg = -0.442/-0.870/-0.599/-0.536  nearest kansai  w2v_L9_dtw:tokyo  w2v_L24_dtw:tokyo  w2v_L24_mean:kagoshima  w2v_L9_mean:kansai  meanlevel_rec:kansai  emd_rec:kansai
+KS02.wav: items 23  f0dtw_rec z T/K/Ta/Kg = -0.882/-1.192/-1.015/-0.656  nearest kansai  w2v_L9_dtw:kagoshima  w2v_L24_dtw:tokyo  w2v_L24_mean:kagoshima  w2v_L9_mean:kansai  meanlevel_rec:tarui  emd_rec:kansai
+KS03.wav: items 23  f0dtw_rec z T/K/Ta/Kg = -0.843/-1.201/-1.003/-0.946  nearest kansai  w2v_L9_dtw:tarui  w2v_L24_dtw:kansai  w2v_L24_mean:kagoshima  w2v_L9_mean:kansai  meanlevel_rec:tarui  emd_rec:kansai
+KS04.wav: items 23  f0dtw_rec z T/K/Ta/Kg = -0.413/-0.272/-0.472/+0.131  nearest tarui  w2v_L9_dtw:tarui  w2v_L24_dtw:kansai  w2v_L24_mean:kagoshima  w2v_L9_mean:kansai  meanlevel_rec:tarui  emd_rec:tarui
+KS05.wav: items 23  f0dtw_rec z T/K/Ta/Kg = -0.731/-1.250/-1.024/-0.660  nearest kansai  w2v_L9_dtw:kansai  w2v_L24_dtw:kansai  w2v_L24_mean:tarui  w2v_L9_mean:kansai  meanlevel_rec:tarui  emd_rec:tarui
+KS06.wav: items 23  f0dtw_rec z T/K/Ta/Kg = -0.801/-1.285/-0.945/-0.886  nearest kansai  w2v_L9_dtw:tarui  w2v_L24_dtw:kansai  w2v_L24_mean:kansai  w2v_L9_mean:kansai  meanlevel_rec:tarui  emd_rec:kansai
+KS07.wav: items 21  f0dtw_rec z T/K/Ta/Kg = -0.153/-0.621/-0.469/+0.014  nearest kansai  w2v_L9_dtw:kansai  w2v_L24_dtw:tokyo  w2v_L24_mean:tokyo  w2v_L9_mean:tokyo  meanlevel_rec:tokyo  emd_rec:kansai
+
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 422/422 [00:00<00:00, 44238.85it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: facebook/wav2vec2-large-xlsr-53
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+quantizer.codevectors        | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+project_hid.bias             | UNEXPECTED |  | 
+project_hid.weight           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+TK01.wav: items 22  f0dtw_rec z T/K/Ta/Kg = -1.624/-0.850/-1.216/-0.567  nearest tokyo  w2v_L9_dtw:tokyo  w2v_L24_dtw:kagoshima  w2v_L24_mean:kansai  w2v_L9_mean:tokyo  meanlevel_rec:tarui  emd_rec:tokyo
+TK02.wav: items 23  f0dtw_rec z T/K/Ta/Kg = -1.666/-0.845/-1.426/-0.444  nearest tokyo  w2v_L9_dtw:tarui  w2v_L24_dtw:tarui  w2v_L24_mean:tarui  w2v_L9_mean:kansai  meanlevel_rec:tarui  emd_rec:tarui
+TK03.wav: items 23  f0dtw_rec z T/K/Ta/Kg = -1.410/-0.934/-1.250/-0.681  nearest tokyo  w2v_L9_dtw:kansai  w2v_L24_dtw:tarui  w2v_L24_mean:kansai  w2v_L9_mean:tokyo  meanlevel_rec:tarui  emd_rec:tarui
+TK05.wav: items 22  f0dtw_rec z T/K/Ta/Kg = -1.377/-0.819/-1.022/-0.461  nearest tokyo  w2v_L9_dtw:tokyo  w2v_L24_dtw:kansai  w2v_L24_mean:tarui  w2v_L9_mean:kansai  meanlevel_rec:tarui  emd_rec:tokyo
+TK06.wav: items 20  f0dtw_rec z T/K/Ta/Kg = -0.501/-0.408/-0.391/-0.158  nearest tokyo  w2v_L9_dtw:tarui  w2v_L24_dtw:kansai  w2v_L24_mean:kagoshima  w2v_L9_mean:kansai  meanlevel_rec:tarui  emd_rec:tarui
+TK07.wav: items 22  f0dtw_rec z T/K/Ta/Kg = -1.317/-0.969/-1.241/-0.649  nearest tokyo  w2v_L9_dtw:tarui  w2v_L24_dtw:tokyo  w2v_L24_mean:tokyo  w2v_L9_mean:tokyo  meanlevel_rec:tarui  emd_rec:tokyo
+TK08.wav: items 21  f0dtw_rec z T/K/Ta/Kg = -0.653/-0.179/-0.324/-0.274  nearest tokyo  w2v_L9_dtw:tokyo  w2v_L24_dtw:tokyo  w2v_L24_mean:kagoshima  w2v_L9_mean:tokyo  meanlevel_rec:tarui  emd_rec:tokyo
+DONE 14 files -> results_endpoint/speaker_scores_rec.csv, results_endpoint/kashiwabara_scores_rec.csv

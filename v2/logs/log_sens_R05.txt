@@ -1,0 +1,12 @@
+=== TAG=a0.7_mean_R0.5_b0.15 alpha=0.7 center=mean ref_scale=track ===
+         file  z_tokyo  z_kansai  z_tarui  z_kagoshima z_nearest
+kagoshima.WAV   -0.483    -0.579   -0.426       -0.928 kagoshima
+   kansai.WAV   -0.652    -0.984   -0.893       -0.666    kansai
+    tarui.WAV   -0.373    -0.373   -0.502        0.053     tarui
+    tokyo.WAV   -0.670    -0.278   -0.475       -0.458     tokyo
+Kashiwabara z_nearest: {'tarui': 30, 'tokyo': 22, 'kagoshima': 8, 'kansai': 8}
+z_dT-dK median +0.014
+agreement with primary (Kashiwabara): 68/68 = 100.0%
+changed speakers: 0
+spearman axis vs primary: 0.999
+DONE

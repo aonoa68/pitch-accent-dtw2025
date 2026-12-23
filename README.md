@@ -1,4 +1,22 @@
-# Speaker-normalized Acoustic Distance for Japanese Pitch Accent
+# Placing speakers on the Tokyo–Kansai pitch-accent gradient
+
+Code, derived data and results for two versions of this work.
+
+**Current version (v2, 2026-12): phrase-level measure and end-point test.**
+Materials for the manuscript *Placing speakers on the Tokyo–Kansai pitch-accent gradient: a
+phrase-level, speaker-normalized acoustic measure evaluated on a transitional dialect
+community and on Tokyo-type and Kansai-type speakers* are in [`v2/`](v2/) — see
+[`v2/README_v2.md`](v2/README_v2.md) for the layout. The v2 analysis works at the level of
+short phrases (bunsetsu) with reference-wise score normalization, and adds 14 newly recorded
+Tokyo-type and Kansai-type speakers (end-point test) to the 68 Kashiwabara speakers.
+
+**Earlier version (v1, 2026-07): whole-utterance measure.** The files at the repository root
+(described below) belong to the earlier manuscript and are kept unchanged for reference; the
+corresponding archived release is tag `v1.0.0`.
+
+---
+
+# v1 — Speaker-normalized Acoustic Distance for Japanese Pitch Accent
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)

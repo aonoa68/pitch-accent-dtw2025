@@ -1,0 +1,13 @@
+method,test,stat,p,delta,passed
+f0dtw_sym,MW_tokyo_vs_kansai,0.0,0.0005827505827505828,-1.0,True
+f0dtw_sym,MW_tokyo_vs_kashiwabara,52.0,0.00021559429892693322,-0.7815126050420168,
+f0dtw_sym,MW_kashiwabara_vs_kansai,37.0,3.465385206696685e-05,-0.8445378151260504,
+f0dtw_sym,JT_tokyo<kashiwabara<kansai,912.0,9.999000099990002e-05,,True
+meanlevel_sym,MW_tokyo_vs_kansai,22.0,0.8047785547785549,-0.10204081632653061,False
+meanlevel_sym,MW_tokyo_vs_kashiwabara,357.0,0.028680563223089376,0.5,
+meanlevel_sym,MW_kashiwabara_vs_kansai,101.0,0.010602070499897009,-0.5756302521008403,
+meanlevel_sym,JT_tokyo<kashiwabara<kansai,521.0,0.40385961403859616,,False
+emd_sym,MW_tokyo_vs_kansai,0.0,0.0005827505827505828,-1.0,True
+emd_sym,MW_tokyo_vs_kashiwabara,126.0,0.040440928475556734,-0.47058823529411764,
+emd_sym,MW_kashiwabara_vs_kansai,73.0,0.0015079529361169172,-0.6932773109243697,
+emd_sym,JT_tokyo<kashiwabara<kansai,802.0,0.00019998000199980003,,True
